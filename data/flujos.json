@@ -1,0 +1,11 @@
+{
+  "nuevo empleado": {
+    "titulo": "Flujo - Nuevo Empleado",
+    "pasos": [
+      "Solicitar documentos",
+      "Validar información",
+      "Registrar en sistema",
+      "Notificar a RRHH"
+    ]
+  }
+}

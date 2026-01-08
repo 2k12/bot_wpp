@@ -1,0 +1,11 @@
+{
+  "contratacion": {
+    "titulo": "Documentos para Contratación",
+    "items": [
+      "Cédula",
+      "Papeleta de votación",
+      "Certificado bancario",
+      "Hoja de vida"
+    ]
+  }
+}
